@@ -1,0 +1,34 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+body {
+    background-color: #f8f9fa;
+}
+
+/* Pagination Soope Food */
+
+.pagination {
+    margin-bottom: 0;
+    gap: 3px;
+}
+
+.pagination .page-link {
+    color: #6b2ca0;
+    border: 1px solid #ded5e8;
+    padding: 10px 17px;
+    font-size: 16px;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #6b2ca0;
+    border-color: #6b2ca0;
+    color: white;
+}
+
+.pagination .page-link:hover {
+    background-color: #f0e8f7;
+    color: #6b2ca0;
+}
+
+.pagination .page-item.disabled .page-link {
+    color: #aaa;
+}
